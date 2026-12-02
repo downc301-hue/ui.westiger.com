@@ -26,7 +26,7 @@ r.setAttribute('lang',l);if(l==='en')r.classList.add('i18n-wait')})();
 <body data-view="grid">
 <a class="g-skip" href="#grid" data-i18n="skip">跳到元素列表</a>
 
-<!-- 좁은 화면: 위쪽 바. 메뉴를 누르면 侧边栏가 왼쪽에서 서랍처럼 나옵니다 -->
+<!-- 窄屏：顶部栏，点菜单后侧边栏从左滑出 -->
 <header class="g-top">
   <button class="g-top-b" type="button" id="side-open" aria-controls="side" aria-expanded="false" aria-label="打开菜单" data-i18n-attr="aria-label:menuOpen">
     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 7.5h15M4.5 12h15M4.5 16.5h15"/></svg>
@@ -59,7 +59,7 @@ r.setAttribute('lang',l);if(l==='en')r.classList.add('i18n-wait')})();
     <div class="g-head-r">
       <button class="g-link g-link--skill" type="button" id="to-skill" data-i18n="skillBtn">智能体技能</button>
       <button class="g-link" type="button" id="to-guide" data-i18n="guideBtn">使用方法</button>
-      <a class="g-link" href="https://github.com/Seokwoooo/lucian-uxui-prompt" target="_blank" rel="noopener">GitHub<span aria-hidden="true"> ↗</span></a>
+      <a class="g-link" href="https://github.com/downc301-hue/ui.westiger.com" target="_blank" rel="noopener">GitHub 中文版<span aria-hidden="true"> ↗</span></a>
     </div>
   </div>
   <div class="g-side-foot">
@@ -72,7 +72,7 @@ r.setAttribute('lang',l);if(l==='en')r.classList.add('i18n-wait')})();
       <div class="g-lang" role="group" aria-label="语言" data-i18n-attr="aria-label:langGroup">
         <span class="g-lang-pill" aria-hidden="true"></span>
         <svg class="g-lang-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.4 2.3 3.6 5.1 3.6 8.5s-1.2 6.2-3.6 8.5c-2.4-2.3-3.6-5.1-3.6-8.5S9.6 5.8 12 3.5z"/></svg>
-        <button class="g-lang-b" type="button" data-lang="ko" lang="ko" aria-pressed="false" aria-label="한국어">KO</button>
+        <button class="g-lang-b" type="button" data-lang="ko" lang="ko" aria-pressed="false" aria-label="韩语">KO</button>
         <button class="g-lang-b" type="button" data-lang="en" lang="en" aria-pressed="false" aria-label="English">EN</button>
         <button class="g-lang-b" type="button" data-lang="zh" lang="zh-CN" aria-pressed="true" aria-label="中文">ZH</button>
       </div>
@@ -126,7 +126,7 @@ r.setAttribute('lang',l);if(l==='en')r.classList.add('i18n-wait')})();
 </div>
 </div>
 
-<!-- 아래 가운데에 떠 있는 검색창. 예시 검색어가 한 글자씩 쳐졌다 지워집니다 -->
+<!-- 底部居中的搜索框，示例关键词逐字输入又清除 -->
 <div class="g-search" id="search" role="search">
   <svg class="g-search-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.2 4.2"/></svg>
   <input id="q" type="search" autocomplete="off" spellcheck="false" enterkeyhint="search" placeholder="按钮、图表、登录…" aria-label="搜索元素" data-i18n-attr="aria-label:searchLabel">
@@ -137,7 +137,7 @@ r.setAttribute('lang',l);if(l==='en')r.classList.add('i18n-wait')})();
   </button>
 </div>
 
-<!-- Reels: 한 화면에 요소 하나. 위아래로 넘깁니다 -->
+<!-- 全屏浏览：一屏一个元素，上下切换 -->
 <div class="g-reel" id="reel" role="region" aria-label="UI 元素全屏浏览" data-i18n-attr="aria-label:reel" aria-hidden="true"></div>
 <nav class="g-hud" id="hud" aria-label="浏览控制" data-i18n-attr="aria-label:hud">
   <button class="g-hud-b" type="button" data-act="back" aria-label="返回网格" data-i18n-attr="aria-label:back">
@@ -193,9 +193,9 @@ r.setAttribute('lang',l);if(l==='en')r.classList.add('i18n-wait')})();
   </div>
   <ol class="g-steps" id="guide-steps">
     <li><b>先看演示，再亲手试试。</b>元素进入视野时会自动循环播放一段操作演示；你一点它或用键盘聚焦，演示就会停下让你自己操作，离开一会儿后又重新开始。</li>
-    <li><b>复制提示词</b>包含元素的完整可运行代码和使用说明。粘贴到项目的 AI 工具里，告诉它放在哪里即可。</li>
-    <li><b>下载代码文件</b>会把同一元素保存为独立 HTML，明暗主题令牌都已包含，直接打开即可。</li>
-    <li>语言、主题和自动播放可在左下角切换，选择会被记住。</li>
+    <li>卡片下方的 <b>Claude</b> 和 <b>Codex</b> 按钮会复制一段提示词，其中包含元素的完整可运行代码和使用说明。粘贴到项目的 AI 工具里，告诉它放在哪里即可。<b>复制代码</b>只复制元素代码。</li>
+    <li>点击卡片名称可查看提示词和代码，用<b>下载代码文件</b>可保存一个独立的 HTML 文件，明暗主题令牌都已包含，直接打开即可。</li>
+    <li>收藏的元素会集中在左侧的<b>已保存</b>中（仅保存在当前浏览器）。卡片右上角的太阳/月亮按钮只切换该卡片的明暗。语言、主题、自动播放在左下角设置，选择会被记住。</li>
   </ol>
   <section class="g-skill" id="guide-skill" aria-labelledby="skill-title" tabindex="-1">
     <h3 class="g-skill-t" id="skill-title" data-i18n="skillTitle">交给 AI 智能体完成</h3>
@@ -208,9 +208,9 @@ r.setAttribute('lang',l);if(l==='en')r.classList.add('i18n-wait')})();
     <dl class="g-skill-use">
       <dt data-i18n="useAsk">直接描述需求</dt><dd data-i18n="useAskEx">“用 lucian-uxui 技能帮我加一个定价开关和 FAQ”</dd>
       <dt data-i18n="usePick">按编号挑选</dt><dd data-i18n="usePickEx">“用 lucian-uxui 技能添加 056 号元素”</dd>
-      <dt data-i18n="useCall">直接调用</dt><dd data-i18n-html="useCallEx">Claude Code <code>/lucian-uxui</code> (플러그인은 <code>/lucian-uxui:lucian-uxui</code>) · Codex <code>$lucian-uxui</code></dd>
+      <dt data-i18n="useCall">直接调用</dt><dd data-i18n-html="useCallEx">Claude Code <code>/lucian-uxui</code> （插件用 <code>/lucian-uxui:lucian-uxui</code>） · Codex <code>$lucian-uxui</code></dd>
     </dl>
-    <p class="g-skill-links"><a href="https://github.com/Seokwoooo/lucian-uxui" target="_blank" rel="noopener">GitHub</a><a href="https://lucianlabs.dev/uxui-prompt/introducing/#ch-skill" data-i18n="skillMore">了解更多</a></p>
+    <p class="g-skill-links"><a href="https://github.com/downc301-hue/ui.westiger.com" target="_blank" rel="noopener">GitHub 中文版</a><a href="https://github.com/downc301-hue/ui.westiger.com/blob/main/README.zh-CN.md" target="_blank" rel="noopener" data-i18n="skillMore">了解更多</a></p>
   </section>
   <p class="g-note" data-i18n-html="guideNote">开发说明 · 每个元素的样式和脚本都限定在 <code>.ux</code> 与 <code>.uNNN</code> 前缀内。颜色使用 <code>--ux-*</code> 令牌，可直接映射到项目主题变量。</p>
 </dialog>
