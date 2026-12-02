@@ -482,19 +482,19 @@ body[data-view="reel"] .g-reel{opacity:1;visibility:visible;transform:none;trans
 .js .g-slide.is-on .g-slide-meta>:nth-child(2){transition-delay:.05s}
 .js .g-slide.is-on .g-slide-meta>:nth-child(3){transition-delay:.1s}
 .js .g-slide.is-on .g-slide-meta>:nth-child(4){transition-delay:.15s}
-/* 넓은 화면: 요소는 가운데, 뒤에는 흐린 그라디언트 글로우. 설명은 무대 아래 같은 폭으로 정렬 */
+/* 넓은 화면: 요소는 배경 글로우가 있는 쪽(기본 왼쪽)에, 설명은 반대쪽에 세로로 가운데 정렬 */
 @media (min-width:1100px){
-  .g-slide-stage{left:50%;right:auto;width:min(860px,calc(100% - 260px));transform:translateX(-50%);top:96px;bottom:270px}
-  .g-slide-stage::before{content:'';position:absolute;inset:-6%;z-index:-1;pointer-events:none;border-radius:40px;
+  .g-slide-stage{left:max(28px,calc(50% - 640px));right:auto;width:min(720px,46vw);top:100px;bottom:120px}
+  .g-slide-stage::before{content:'';position:absolute;inset:-8%;z-index:-1;pointer-events:none;border-radius:40px;
     background:
-      radial-gradient(48% 56% at 30% 34%,color-mix(in oklab,var(--h,#7B61FF) 42%,transparent),transparent 74%),
-      radial-gradient(44% 50% at 74% 62%,color-mix(in oklab,var(--h2,#3D8BFF) 34%,transparent),transparent 74%),
-      radial-gradient(38% 44% at 56% 20%,color-mix(in oklab,#22C3A6 18%,transparent),transparent 74%);
-    filter:blur(46px);animation:g-drift 16s ease-in-out infinite alternate}
+      radial-gradient(52% 60% at 34% 36%,color-mix(in oklab,var(--h,#7B61FF) 46%,transparent),transparent 74%),
+      radial-gradient(46% 52% at 72% 64%,color-mix(in oklab,var(--h2,#3D8BFF) 34%,transparent),transparent 74%);
+    filter:blur(44px);animation:g-drift 16s ease-in-out infinite alternate}
   .g-slide:not(.is-on) .g-slide-stage::before{animation-play-state:paused}
-  .g-slide-meta{left:50%;right:auto;width:min(560px,calc(100% - 260px));transform:translateX(-50%);bottom:56px;text-align:left}
-  .g-slide-t{font-size:clamp(30px,2.6vw,40px)}
+  .g-slide-meta{left:calc(max(28px,calc(50% - 640px)) + min(720px,46vw) + 44px);right:auto;width:min(460px,calc(50% - 160px));top:50%;bottom:auto;transform:translateY(-50%);text-align:left}
+  .g-slide-t{font-size:clamp(28px,2.4vw,38px)}
   .g-slide-s{font-size:15px}
+  .g-slide-hint{margin-top:14px}
 }
 .g-rail{position:absolute;right:max(24px,calc(50% - 600px));bottom:46px;display:flex;flex-direction:column;gap:16px}
 @media (min-width:1100px){.g-rail{right:24px;bottom:32px}}
